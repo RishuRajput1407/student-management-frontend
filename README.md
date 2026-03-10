@@ -1,4 +1,4 @@
-# Student Management System - Frontend
+# Student Management System
 
 This project is a React-based frontend application built as part of the technical assignment for the Frontend Developer Intern position. It fulfills all mandatory requirements by handling all CRUD operations entirely on the frontend using in-memory state.
 
@@ -20,8 +20,5 @@ This project is a React-based frontend application built as part of the technica
 To run this project locally on your machine:
 
 1. Clone the repository or extract the zip file.
-2. Navigate to the project directory:
-   ```bash
-   cd student-frontend
    npm install
    npm run dev
